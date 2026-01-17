@@ -1,0 +1,30 @@
+header {
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--drr-color-bg-header);
+}
+
+nav {
+    width: 100%;
+    max-width: 960px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.drr-container {
+    display: flex;
+    align-items: center;
+}
+
+.drr-container p {
+    padding-right: 20px;
+    color: var(--drr-color-font-header);
+    font-size: 16px;
+}
+
+.drr-nav-image img {
+    width: 30px;
+    height: 30px;
+}
